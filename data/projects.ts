@@ -38,8 +38,60 @@ export interface ProjectItem {
  */
 export const projectsData: ProjectItem[] = [
   {
-    id: "kalawewakayaking",
+    id: "dermelle",
     number: "01",
+    slug: "dermelle",
+    title: "DERMELLE",
+    category: "Full-Stack Clinic Platform / Web Application",
+    tagline:
+      "Aesthetic Skin & Hair Clinic Website & Multi-Role Management Platform",
+    description:
+      "Full-stack luxury clinic website and multi-role clinic management platform built with Next.js 16, React 19, Prisma 7, and Supabase PostgreSQL—featuring patient online booking, doctor portals, FEFO batch inventory, billing/invoices, and role-based access control.",
+    technologies: [
+      "Next.js 16.5",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS v4",
+      "Framer Motion",
+      "Prisma 7.10",
+      "Supabase PostgreSQL",
+      "jose",
+      "bcryptjs",
+    ],
+    frameType: "browser",
+    badge: "Live · Full-Stack",
+    screenshot: "/images/projects/dermelle.jpg",
+    liveUrl: "https://dermelle.netlify.app/",
+    githubUrl: "https://github.com/Vihanga13/Dermelle.git",
+    caseStudy: {
+      overview:
+        "DERMELLE combines a luxury public clinic showcase with a 5-role internal clinic management platform built on Next.js 16.5 (App Router), React 19, Prisma 7.10 (@prisma/adapter-pg), and Supabase PostgreSQL, deployed to Netlify via OpenNext.",
+      problem:
+        "Aesthetic clinics need an editorial patient booking experience alongside concurrency-safe clinical operations—preventing double-bookings, expired consumable usage, negative stock, and blurred revenue versus cash collection accounting.",
+      responsibilities: [
+        "Built the editorial public clinic website with an interactive 3D hero treatment ring, horizontal scroll-linked treatment galleries, skincare dispensary catalog, and Thalawathugoda Google Maps integration.",
+        "Engineered multi-step consultation booking (/api/bookings/slots, /api/bookings) with live Asia/Colombo slot availability and session-preserved login/registration redirects.",
+        "Implemented 5-role authentication and dedicated portals for Patients (/login, /register, /account), Doctors (/doctor/login, /doctor), and Admin / Manager / Staff (/admin/login, /admin) with bcryptjs, jose HTTP-only JWTs, and live DB isActive & role checks.",
+        "Architected transactional FEFO batch inventory, printable patient & admin invoices, append-only Audit Log, and separated Business Reports.",
+      ],
+      features: [
+        "3D hero ring & scroll-linked treatment galleries",
+        "Live Asia/Colombo consultation booking",
+        "5-role RBAC portals (Patient, Doctor, Staff, Manager, Admin)",
+        "FEFO batch inventory & expired/quarantined stock isolation",
+        "Advisory & row-locked bookings and payments",
+        "Separated Revenue, Collections & Audit Log reporting",
+      ],
+      challenges: [
+        "Preventing double-bookings, negative stock, and duplicate or over-limit payments under concurrent requests using PostgreSQL advisory locks (pg_advisory_xact_lock) and SELECT ... FOR UPDATE row locks.",
+        "Enforcing atomic First-Expired, First-Out (FEFO) consumable deductions across StockBatch and StockMovement with full rollback on insufficient stock.",
+        "Strictly separating Revenue Earned, Payments Collected, Outstanding Balances, and Inventory Consumption Cost across business reports.",
+      ],
+    },
+  },
+  {
+    id: "kalawewakayaking",
+    number: "02",
     slug: "kalawewakayaking",
     title: "KalawewaKayaking",
     category: "Web Development",
@@ -79,7 +131,7 @@ export const projectsData: ProjectItem[] = [
   },
   {
     id: "nutritious-app",
-    number: "02",
+    number: "03",
     slug: "ai-driven-nutritious-app",
     title: "AI-Driven Nutritious App",
     category: "Artificial Intelligence / Mobile Application",
@@ -119,7 +171,7 @@ export const projectsData: ProjectItem[] = [
   },
   {
     id: "aigrow",
-    number: "03",
+    number: "04",
     slug: "aigrow",
     title: "AiGROW",
     category: "Professional Web Development",
@@ -159,7 +211,7 @@ export const projectsData: ProjectItem[] = [
   },
   {
     id: "apptelic",
-    number: "04",
+    number: "05",
     slug: "apptelic",
     title: "AppTelic",
     category: "Mobile Application Development",
@@ -198,7 +250,7 @@ export const projectsData: ProjectItem[] = [
   },
   {
     id: "thumblyapp",
-    number: "05",
+    number: "06",
     slug: "thumblyapp",
     title: "ThumblyApp",
     category: "Web and Mobile Development",
@@ -237,7 +289,7 @@ export const projectsData: ProjectItem[] = [
   },
   {
     id: "waste-glass-collection",
-    number: "06",
+    number: "07",
     slug: "waste-glass-collection-system",
     title: "Waste Glass Collection System",
     category: "Full-Stack Mobile & Backend / Solo Project",
@@ -283,7 +335,7 @@ export const projectsData: ProjectItem[] = [
   },
   {
     id: "medsync",
-    number: "07",
+    number: "08",
     slug: "medsync",
     title: "MedSync",
     category: "Healthcare Software / Group Project",
@@ -320,7 +372,7 @@ export const projectsData: ProjectItem[] = [
   },
   {
     id: "green-ride",
-    number: "08",
+    number: "09",
     slug: "green-ride",
     title: "Green Ride",
     category: "Mobile Application / Group Project",
@@ -355,7 +407,7 @@ export const projectsData: ProjectItem[] = [
   },
   {
     id: "green-stay",
-    number: "09",
+    number: "10",
     slug: "green-stay",
     title: "Green Stay",
     category: "Web Platform / Group Project",

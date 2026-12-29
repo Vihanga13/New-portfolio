@@ -302,6 +302,9 @@ export const siteConfig: SiteConfig = {
       subtitle: "Relational, document, and offline-first persistence layers",
       icon: "database",
       skills: [
+        "PostgreSQL",
+        "Supabase",
+        "Prisma",
         "MySQL",
         "MongoDB",
         "Firebase Firestore",
