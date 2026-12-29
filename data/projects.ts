@@ -105,7 +105,7 @@ export const projectsData: ProjectItem[] = [
     isEditable: true,
     screenshot: "/images/projects/kalawewakayaking.jpg",
     liveUrl: null,
-    githubUrl: null,
+    githubUrl: "https://github.com/Vihanga13/Kalawewa-Kayaking-",
     caseStudy: {
       overview:
         "KalawewaKayaking is a web project designed to showcase kayaking experiences at Kalawewa with clear tour information, visual storytelling, and an approachable inquiry flow across desktop and mobile devices.",
@@ -144,7 +144,7 @@ export const projectsData: ProjectItem[] = [
     badge: "Final-Year Solo Project",
     screenshot: "/images/projects/nutritious-app.jpg",
     liveUrl: null,
-    githubUrl: null,
+    githubUrl: "https://github.com/Vihanga13/final-one",
     caseStudy: {
       overview:
         "Independently conceived, trained, and built as my BSc (Hons) Computer Science final-year project, this cross-platform Flutter app connects to a custom-trained PyTorch ML model served via a Flask API backend, storing meal recognition results and nutrition data in Firebase.",
@@ -185,7 +185,7 @@ export const projectsData: ProjectItem[] = [
     isEditable: true,
     screenshot: "/images/projects/aigrow.jpg",
     liveUrl: null,
-    githubUrl: null,
+    githubUrl: "https://github.com/Vihanga13/AIGrow---Codegen",
     caseStudy: {
       overview:
         "A professional web development engagement focused on crafting responsive layouts, clean semantic markup, and user-focused interface implementation aligned with modern web standards.",
@@ -224,7 +224,7 @@ export const projectsData: ProjectItem[] = [
     badge: "Mobile + AI",
     screenshot: "/images/projects/apptelic.jpg",
     liveUrl: null,
-    githubUrl: null,
+    githubUrl: "https://github.com/Vihanga13/AppTelic.com",
     caseStudy: {
       overview:
         "AppTelic brings together cross-platform Flutter development, secure multi-provider authentication, and fast AI inference via the Groq API inside a focused mobile experience.",
@@ -309,7 +309,7 @@ export const projectsData: ProjectItem[] = [
     badge: "Solo Project",
     screenshot: "/images/projects/waste-glass-collection.jpg",
     liveUrl: null,
-    githubUrl: null,
+    githubUrl: "https://github.com/Vihanga13/waste-glass-flutter-app",
     caseStudy: {
       overview:
         "An end-to-end logistics and waste glass collection platform pairing an offline-first Flutter mobile client with an ASP.NET Core (.NET 9) backend deployed via Docker and Render.",
