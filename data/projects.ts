@@ -46,7 +46,7 @@ export const projectsData: ProjectItem[] = [
     tagline:
       "Aesthetic Skin & Hair Clinic Website & Multi-Role Management Platform",
     description:
-      "Full-stack luxury clinic website and multi-role clinic management platform built with Next.js 16, React 19, Prisma 7, and Supabase PostgreSQL—featuring patient online booking, doctor portals, FEFO batch inventory, billing/invoices, and role-based access control.",
+      "Full-stack luxury clinic website and multi-role clinic management platform built with Next.js 16, React 19, Prisma 7, and Supabase PostgreSQL, featuring patient online booking, doctor portals, FEFO batch inventory, billing/invoices, and role-based access control.",
     technologies: [
       "Next.js 16.5",
       "React 19",
@@ -67,7 +67,7 @@ export const projectsData: ProjectItem[] = [
       overview:
         "DERMELLE combines a luxury public clinic showcase with a 5-role internal clinic management platform built on Next.js 16.5 (App Router), React 19, Prisma 7.10 (@prisma/adapter-pg), and Supabase PostgreSQL, deployed to Netlify via OpenNext.",
       problem:
-        "Aesthetic clinics need an editorial patient booking experience alongside concurrency-safe clinical operations—preventing double-bookings, expired consumable usage, negative stock, and blurred revenue versus cash collection accounting.",
+        "Aesthetic clinics need an editorial patient booking experience alongside concurrency-safe clinical operations, preventing double-bookings, expired consumable usage, negative stock, and blurred revenue versus cash collection accounting.",
       responsibilities: [
         "Built the editorial public clinic website with an interactive 3D hero treatment ring, horizontal scroll-linked treatment galleries, skincare dispensary catalog, and Thalawathugoda Google Maps integration.",
         "Engineered multi-step consultation booking (/api/bookings/slots, /api/bookings) with live Asia/Colombo slot availability and session-preserved login/registration redirects.",
@@ -99,7 +99,7 @@ export const projectsData: ProjectItem[] = [
     description:
       "A web project built for KalawewaKayaking to present kayaking tours, location highlights, and visitor inquiries through a clean, responsive interface.",
     technologies: [],
-    technologiesNote: "Editable in data/projects.ts — add exact stack tags",
+    technologiesNote: "Editable in data/projects.ts: add exact stack tags",
     frameType: "browser",
     badge: "Web Project",
     isEditable: true,
@@ -179,7 +179,7 @@ export const projectsData: ProjectItem[] = [
     description:
       "A professional website development project involving modern web development practices, responsive layouts and user-focused interface implementation.",
     technologies: [],
-    technologiesNote: "Editable in data/projects.ts — add exact stack tags",
+    technologiesNote: "Editable in data/projects.ts: add exact stack tags",
     frameType: "browser",
     badge: "Professional Project",
     isEditable: true,
@@ -258,7 +258,7 @@ export const projectsData: ProjectItem[] = [
     description:
       "A professional development project involving web technologies, mobile application development and dashboard-related functionality.",
     technologies: [],
-    technologiesNote: "Editable in data/projects.ts — add exact stack tags",
+    technologiesNote: "Editable in data/projects.ts: add exact stack tags",
     frameType: "browser",
     badge: "Web & Mobile",
     isEditable: true,

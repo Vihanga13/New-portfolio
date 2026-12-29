@@ -114,7 +114,7 @@ function getAnswer(cmd: string): Answer {
         title: "Can I hire you?",
         lines: [
           "Access granted. Let's build something impactful together.",
-          "Ready to collaborate on web, mobile and AI projects — send a quick note below or jump to Contact.",
+          "Ready to collaborate on web, mobile and AI projects. Send a quick note below or jump to Contact.",
         ],
         actionHref: "#contact",
         actionLabel: "Open full contact form",

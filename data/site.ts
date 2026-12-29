@@ -154,14 +154,14 @@ export const siteConfig: SiteConfig = {
     },
     // Replace `null` with "/images/portrait.jpg" once you add a professional portrait in /public/images/
     portraitImage: "/images/portrait.jpg",
-    portraitAlt: "Vihanga Nilusha — Software Engineer",
+    portraitAlt: "Vihanga Nilusha | Software Engineer",
     logoImage: "/images/logo-vn.jpg",
     cvPath: "/cv/Vihanga-Nilusha-CV.pdf",
     cvFileName: "Vihanga-Nilusha-CV.pdf",
   },
 
   seo: {
-    title: "Vihanga Nilusha — Software Engineer | Full-Stack & Mobile Developer",
+    title: "Vihanga Nilusha | Software Engineer, Full-Stack & Mobile Developer",
     description:
       "Portfolio of Vihanga Nilusha, a Software Engineer in Sri Lanka specializing in Full-Stack Web Development, Flutter Mobile Applications, and AI-powered solutions.",
     siteUrl: "https://vihanganilusha-me.netlify.app",
@@ -448,7 +448,7 @@ export const siteConfig: SiteConfig = {
       "Covered software engineering principles, full-stack systems, databases, and applied machine learning.",
     ],
     secondary: {
-      qualification: "GCE Advanced Level — Mathematics Stream",
+      qualification: "GCE Advanced Level - Mathematics Stream",
       institution: "Prince of Wales' College",
       year: "2021",
       details: "Physical Stream: C Pass in Physics, C Pass in ICT",
@@ -460,7 +460,7 @@ export const siteConfig: SiteConfig = {
         year: "2023",
       },
       {
-        title: "Certificate in Software Development (Level 1) — Second Class Upper",
+        title: "Certificate in Software Development (Level 1), Second Class Upper",
         issuer: "ATARI City Campus",
         year: "2019",
       },

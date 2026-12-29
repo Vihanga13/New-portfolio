@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     url: siteConfig.seo.siteUrl,
     title: siteConfig.seo.title,
     description: siteConfig.seo.description,
-    siteName: `${siteConfig.person.name} — Portfolio`,
+    siteName: `${siteConfig.person.name} | Portfolio`,
   },
   twitter: {
     card: "summary_large_image",

@@ -106,7 +106,7 @@ function PlaceholderCanvas({
         {project.title}
       </p>
       <p className="mt-1 max-w-[210px] font-mono-code text-[10px] text-[var(--text-muted)]">
-        Screenshot placeholder — add asset in data/projects.ts
+        Screenshot placeholder (add asset in data/projects.ts)
       </p>
     </div>
   );
